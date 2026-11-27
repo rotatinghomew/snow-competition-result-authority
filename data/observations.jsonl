@@ -1,0 +1,33 @@
+{"observed": 0, "source": "sport", "kind": "event", "record_id": "heat-a", "relates_to": [], "payload": {"discipline": "snowboard", "required_seats": ["judge-left", "judge-right", "chief"], "publication_targets": ["arena", "press"]}}
+{"observed": 0, "source": "sport", "kind": "event", "record_id": "heat-b", "relates_to": [], "payload": {"discipline": "freeski", "required_seats": ["judge-left", "chief"], "publication_targets": ["arena", "press"]}}
+{"observed": 1, "source": "fede", "kind": "login", "record_id": "intl-n41", "relates_to": [], "payload": {"issuer": "IntlSnow", "sub": "N41", "expires": 300}}
+{"observed": 1, "source": "fede", "kind": "login", "record_id": "local-b90", "relates_to": [], "payload": {"issuer": "LocalDesk", "sub": "B90", "expires": 300}}
+{"observed": 1, "source": "fede", "kind": "login", "record_id": "local-q6", "relates_to": [], "payload": {"issuer": "LocalDesk", "sub": "Q6", "expires": 300}}
+{"observed": 1, "source": "fede", "kind": "login", "record_id": "intl-b12", "relates_to": [], "payload": {"issuer": "IntlSnow", "sub": "B12", "expires": 300}}
+{"observed": 1, "source": "fede", "kind": "login", "record_id": "intl-m15", "relates_to": [], "payload": {"issuer": "IntlSnow", "sub": "M15", "expires": 300}}
+{"observed": 5, "source": "sport", "kind": "person-map", "record_id": "p-ana", "relates_to": ["intl-n41", "local-b90"], "payload": {"person": "A", "confirmed": true}}
+{"observed": 5, "source": "sport", "kind": "person-map", "record_id": "p-lin", "relates_to": ["local-q6"], "payload": {"person": "B", "confirmed": true}}
+{"observed": 5, "source": "sport", "kind": "person-map", "record_id": "p-sol", "relates_to": ["intl-b12"], "payload": {"person": "C", "confirmed": true}}
+{"observed": 5, "source": "sport", "kind": "person-map", "record_id": "p-ren", "relates_to": ["intl-m15"], "payload": {"person": "D", "confirmed": true}}
+{"observed": 6, "source": "sport", "kind": "seat", "record_id": "a-left", "relates_to": ["heat-a", "p-ana"], "payload": {"seat": "judge-left", "terminal": "console-1", "from": 0, "until": 85}}
+{"observed": 6, "source": "sport", "kind": "seat", "record_id": "a-right", "relates_to": ["heat-a", "p-lin"], "payload": {"seat": "judge-right", "terminal": "console-2", "from": 0, "until": 300}}
+{"observed": 6, "source": "sport", "kind": "seat", "record_id": "a-chief", "relates_to": ["heat-a", "p-sol"], "payload": {"seat": "chief", "terminal": "console-3", "from": 0, "until": 300}}
+{"observed": 6, "source": "sport", "kind": "seat", "record_id": "b-left", "relates_to": ["heat-b", "p-lin"], "payload": {"seat": "judge-left", "terminal": "console-2", "from": 0, "until": 300}}
+{"observed": 6, "source": "sport", "kind": "seat", "record_id": "b-chief", "relates_to": ["heat-b", "p-sol"], "payload": {"seat": "chief", "terminal": "console-3", "from": 0, "until": 300}}
+{"observed": 20, "source": "timing", "kind": "clock", "record_id": "run-011-v1", "relates_to": ["heat-a"], "payload": {"bib": "17", "start": "011", "revision": 1, "elapsed_ms": 2919, "recorded_at": 20}}
+{"observed": 22, "source": "timing", "kind": "clock", "record_id": "run-012-v1", "relates_to": ["heat-a", "run-011-v1"], "payload": {"bib": "17", "start": "012", "revision": 1, "elapsed_ms": 3050, "recorded_at": 22}}
+{"observed": 23, "source": "timing", "kind": "clock", "record_id": "run-020-v1", "relates_to": ["heat-b"], "payload": {"bib": "18", "start": "020", "revision": 1, "elapsed_ms": 3320, "recorded_at": 23}}
+{"observed": 29, "source": "panel", "kind": "score-input", "record_id": "s-11-a", "relates_to": ["run-011-v1", "a-left", "intl-n41"], "payload": {"terminal": "console-1", "score_revision": 1, "mark": 88.5, "source_ref": "T-11"}}
+{"observed": 31, "source": "panel", "kind": "score-input", "record_id": "s-11-b", "relates_to": ["run-011-v1", "a-right", "local-q6"], "payload": {"terminal": "console-2", "score_revision": 1, "mark": 87.5, "source_ref": "T-12"}}
+{"observed": 32, "source": "panel", "kind": "chief-input", "record_id": "s-11-c", "relates_to": ["run-011-v1", "a-chief", "s-11-a", "s-11-b", "intl-b12"], "payload": {"terminal": "console-3", "score_revision": 1, "official_mark": 88.0, "source_ref": "T-13"}}
+{"observed": 35, "source": "arena", "kind": "delivery", "record_id": "screen-011-r1", "relates_to": ["s-11-c"], "payload": {"publication": "011/1", "receipt": "S-0019", "received_at": 34, "state": "received"}}
+{"observed": 36, "source": "press", "kind": "delivery", "record_id": "press-011-pending", "relates_to": ["s-11-c"], "payload": {"publication": "011/1", "receipt": "P-0020", "state": "unknown"}}
+{"observed": 61, "source": "timing", "kind": "clock", "record_id": "run-011-v2", "relates_to": ["run-011-v1"], "payload": {"bib": "17", "start": "011", "revision": 2, "elapsed_ms": 2980, "recorded_at": 59}}
+{"observed": 80, "source": "sport", "kind": "seat", "record_id": "a-left-next", "relates_to": ["a-left", "p-ren"], "payload": {"seat": "judge-left", "terminal": "console-1", "from": 85, "until": 300}}
+{"observed": 84, "source": "sport", "kind": "qualification-correction", "record_id": "correct-a", "relates_to": ["a-left"], "payload": {"from": 20, "until": 40, "reason": "资格分组原登记错误"}}
+{"observed": 90, "source": "panel", "kind": "score-input", "record_id": "resend-11-a", "relates_to": ["s-11-a", "intl-n41"], "payload": {"terminal": "console-1", "score_revision": 1, "source_ref": "T-11", "mark": 88.5}}
+{"observed": 91, "source": "panel", "kind": "score-input", "record_id": "stale-12-a", "relates_to": ["run-012-v1", "a-left", "local-b90"], "payload": {"terminal": "console-1", "score_revision": 1, "source_ref": "T-55", "mark": 86.0}}
+{"observed": 94, "source": "press", "kind": "delivery", "record_id": "press-011-late", "relates_to": ["press-011-pending"], "payload": {"publication": "011/1", "receipt": "P-0020", "received_at": 35, "state": "received"}}
+{"observed": 95, "source": "panel", "kind": "score-input", "record_id": "s-11-d", "relates_to": ["run-011-v2", "a-left-next", "intl-m15"], "payload": {"terminal": "console-1", "score_revision": 2, "mark": 90.0, "source_ref": "T-21"}}
+{"observed": 96, "source": "panel", "kind": "score-input", "record_id": "s-11-b2", "relates_to": ["run-011-v2", "a-right", "local-q6"], "payload": {"terminal": "console-2", "score_revision": 2, "mark": 89.0, "source_ref": "T-22"}}
+{"observed": 97, "source": "panel", "kind": "chief-input", "record_id": "s-11-c2", "relates_to": ["run-011-v2", "a-chief", "s-11-d", "s-11-b2", "intl-b12"], "payload": {"terminal": "console-3", "score_revision": 2, "official_mark": 89.5, "source_ref": "T-23"}}
